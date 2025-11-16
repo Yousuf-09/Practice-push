@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .box{
+            height: 400px;
+            width: 400px;
+            background-color: blue;
+            border-radius: 20px;
+            align-items:  center;
+            display: flex;
+            flex-direction: column;
+        }
+
+        body{
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            height: 100vh;
+        }
+
+        img{
+            border-radius: 50%;
+            background-color: aqua;
+            height: 150px;
+            width: 150px;
+            margin-top: 60px;
+            align-items: center;
+            display: flex;
+        }
+
+        .social{
+            background-color: aqua;
+            height: 50px;
+            width: 300px;
+            border-radius: 20%;
+            margin-top: 30px;
+            align-items: center;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        button{
+            height: 30px;
+            width: 100px;
+            background-color: bisque;
+            margin-top: 20px;
+        }
+
+        button:hover{
+            background-color: aqua;
+        }
+
+        #toggle:checked~.box{
+            display: none;
+        }
+
+        #toggle:checked~.close{
+            display: block;
+        }
+
+        #toggle:checked~.open{
+            display: none;
+        }
+
+        .close{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id = "toggle">
+    <label for="toggle" class = "open">Y</label>
+    <label for="toggle" class = "close">X</label>
+    <div class = "box">
+        <div>
+            <img src="https://i.pinimg.com/564x/3a/3d/4b/3a3d4b04d70cc293fadf195b4e1a7bcb.jpg" alt="">
+        </div>
+        <div class = "social">
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+        </div>
+        <button>Submit</button>
+    </div>
+</body>
+</html>
